@@ -1,44 +1,75 @@
+<div align="center">
+
 # Hi there, I'm Abel 👋
 
+**Full-stack developer · C++ & Python tinkerer · Lifelong learner**
 
-## <img src="https://emojis.slackmojis.com/emojis/images/1490885301/1973/mario_luigi_dance.gif?1490885301" width="30"/> I’m currently working with:
-![C++](https://img.shields.io/badge/-C++-05122A?style=flat&logo=C%2B%2B&logoColor=00599C)
-![Python](https://img.shields.io/badge/-Python-333333?style=flat&logo=python)
+<img src="https://komarev.com/ghpvc/?username=abelleeye&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 
+</div>
 
-### ⚡ Technologies
+---
 
-<center>
-  <table>
-    <tbody>
-      <tr>
-        <td><img width="400px" align="left" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abelleeye&hide=html&layout=compact&theme=dracula&count_private=true" /></td>
-        <td><img width="495px" align="left" src="https://github-readme-stats.vercel.app/api?username=abelleeye&theme=dracula&count_private=true"/></td>
-      </tr>   
-    </tbody> 
-  </table>
-</center> 
+## 🚀 About Me
 
-![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=java&logoColor=ffffff)
-![Html5](https://camo.githubusercontent.com/0c3a16a22ae058cfe38a06dc9ea16404cf006409262f547c9ccfa3ec8b30f71e/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f2d48544d4c352d4533344632363f7374796c653d666c61742d737175617265266c6f676f3d68746d6c35266c6f676f436f6c6f723d7768697465)
-![Css](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=ffffff)
-![JavaScript](https://img.shields.io/badge/-JavaScript-f7e018?style=flat-square&logo=javascript&logoColor=ffffff)
-![Shell](https://img.shields.io/badge/Shell-f05032?style=flat-square&logo=powershell&logoColor=ffffff)
-![Spring](https://img.shields.io/badge/-Spring-6DB33F?style=flat-square&logo=spring&logoColor=ffffff)
-![React.js](http://img.shields.io/badge/-React.js-333333?style=flat&logo=react)
-![AngularJS](https://img.shields.io/badge/-AngularJS-e23237?style=flat-square&logo=angularjs&logoColor=ffffff)
-![Vue.js](https://img.shields.io/badge/-Vue.js-4fc08d?style=flat-square&logo=vue.js&logoColor=ffffff)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=ffffff)
-![Redis](https://img.shields.io/badge/-Redis-dc382d?style=flat-square&logo=redis&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-003545?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-black?style=flat-square&logo=mongodb)
-![Kafka](https://img.shields.io/badge/-Kafka-black?style=flat-square&logo=apache-kafka)
-![Git](https://img.shields.io/badge/-Git-black?style=flat-square&logo=git)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github)
-![GitLab](https://img.shields.io/badge/-GitLab-0052CC?style=flat-square&logo=gitlab)
-![IntelliJ](https://img.shields.io/badge/-IntelliJ%20IDEA-181717?style=flat-square&logo=intellij-idea&logoColor=white)
-![VS Code](https://img.shields.io/badge/-Vscode-181717?style=flat-square&logo=visual-studio-code)
-![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=java)
-![Spring](https://img.shields.io/badge/-Spring-6DB33F?style=flat-square&logo=spring&logoColor=white)
-![React.js](http://img.shields.io/badge/-React.js-333333?style=flat&logo=react)
-![Kubernetes](https://img.shields.io/static/v1?logo=kubernetes&message=Kubernetes&color=00122A&logoColor=white&label=%20&style=plastic)
+- 🔭 Currently working with **C++** and **Python**
+- ☕ Experienced in the **Java / Spring** ecosystem and modern **web frontends**
+- 🐳 Comfortable with containers, message queues and databases in real-world backend systems
+- 🌱 Always exploring new tools, and learning by building
+
+---
+
+## ⚡ Tech Stack
+
+### Languages
+![C++](https://img.shields.io/badge/-C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/-Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7E018?style=for-the-badge&logo=javascript&logoColor=black)
+![Shell](https://img.shields.io/badge/-Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+
+### Frontend
+![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/-React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
+![AngularJS](https://img.shields.io/badge/-AngularJS-E23237?style=for-the-badge&logo=angularjs&logoColor=white)
+
+### Backend & Data
+![Spring](https://img.shields.io/badge/-Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/-Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Kafka](https://img.shields.io/badge/-Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+
+### DevOps & Tools
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitLab](https://img.shields.io/badge/-GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/-IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
+![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=abelleeye&show_icons=true&theme=dracula&count_private=true&hide_border=true" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abelleeye&layout=compact&theme=dracula&hide=html&count_private=true&hide_border=true" alt="Top languages" />
+
+</div>
+
+---
+
+## 🤝 Connect
+
+[![GitHub](https://img.shields.io/badge/-@abelleeye-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abelleeye)
+
+<div align="center">
+
+*Thanks for stopping by — feel free to open an issue or say hi!* ✨
+
+</div>
